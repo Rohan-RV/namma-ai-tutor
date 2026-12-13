@@ -1,0 +1,5 @@
+*.pte
+*.so
+llama_main
+tokenizer.model
+__pycache__/
